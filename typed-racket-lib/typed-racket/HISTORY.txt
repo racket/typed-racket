@@ -1,3 +1,7 @@
+9.4
+- Repair and improve optimizations for floating-point complex numbers.
+- Support and use `flhypot`.
+- Bug fixes and type refinements.
 9.3
 - Bug fixes.
 9.2
